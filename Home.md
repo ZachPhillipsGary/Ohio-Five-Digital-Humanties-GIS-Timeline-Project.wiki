@@ -6,9 +6,10 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 ## Data Types
 ### Alpha 1
-1. Marker - basic map point, can be combined into polygons. 
+1. Marker - basic map point.
 2. Layer - a remote layer file that can be loaded onto the map
 3. Map - another OH5 map that is loaded as a layer onto the map. (EXPERIMENTAL)
 
-### Alpha 2
-1. InlineLayer - a geoJSON or KML string that is rendered by Openlayers3 and loaded onto the map
+
+## Required columns
+
