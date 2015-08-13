@@ -7,3 +7,11 @@ Common errors and how to fix them:
 ## Could not find required column: 
 If you see this error, make sure your map has all the required columns. Remember, for the app to read a google sheet, the first row of the file must have fields with the following labels:
  `type	category	latitude	longitude	datasource	startDate	endDate	 tags	format	parameters	`	
+#I'm getting an Oops! error
+This error can error if you haven't published the Google Sheet you are attempting to load *or* the map you are attempting to loads contains a unpublished map in a map row.
+
+How to publish a Drive Document
+Go to the File menu.
+Select Publish to the web.
+Click Publish
+RELOAD THE FILE
