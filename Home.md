@@ -6,7 +6,7 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 ## Features
 ### Alpha II
-1.  
+
 
 
 ## Required columns
