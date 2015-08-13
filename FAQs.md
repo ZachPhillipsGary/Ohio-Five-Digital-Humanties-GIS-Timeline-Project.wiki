@@ -11,7 +11,7 @@ If you see this error, make sure your map has all the required columns. Remember
 This error can error if you haven't published the Google Sheet you are attempting to load *or* the map you are attempting to loads contains a unpublished map in a map row.
 
 How to publish a Drive Document
-Go to the File menu.
-Select Publish to the web.
-Click Publish
-RELOAD THE FILE
+* Go to the File menu.
+* Select Publish to the web.
+* Click Publish
+* RELOAD THE FILE
