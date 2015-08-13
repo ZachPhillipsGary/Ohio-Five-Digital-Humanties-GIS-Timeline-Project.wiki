@@ -6,4 +6,4 @@ Easy! Once you load a map into the app, simply copy the app URL and then email, 
 Common errors and how to fix them:
 ## Could not find required column: 
 If you see this error, make sure your map has all the required columns. Remember, for the app to read a google sheet, the first row of the file must have fields with the following labels:
- `type	category	latitude	longitude	datasource	startDate	endDate	 tags	format	parameters	`															
+ `type	category	latitude	longitude	datasource	startDate	endDate	 tags	format	parameters	`	
