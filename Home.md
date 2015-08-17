@@ -8,6 +8,7 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 ### Markers
 Marker are used to represent single points of data on the time map. 
+#### Required Fields
 
 | Field        | Legal Values           | Purpose  |
 | ------------- |:-------------:| -----:|
