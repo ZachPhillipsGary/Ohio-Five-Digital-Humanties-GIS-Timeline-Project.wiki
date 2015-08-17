@@ -9,20 +9,18 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 ### Markers
 Marker are used to represent single points of data on the time map. 
 
-| Field        | Required           | Purpose  |
+| Field        | Legal Values           | Purpose  |
 | ------------- |:-------------:| -----:|
-| type     | y | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| type     | marker | Let's the program know what type of data to expect in this row |
+| category      |  any alphanumeric      |   Allows the user to organize data items in many-to-one families |
+| latitude | any      |     |
+| longitude | any      |     |
+| any alphanumeric | any  HTML    |  Stores HTMl description of marker   |
+| startDate | [valid date](https://msdn.microsoft.com/library/ff743760(v=vs.94).aspx)    |  First date at which item is visible   |
+| endDate | [valid date](https://msdn.microsoft.com/library/ff743760(v=vs.94).aspx)    |  Last date at which item is visible   |
 
 
 
- | | Legal values      |       y        marker           | Let's the program know what type of data to expect in this row
-category   n        any alphanumeric | Allows the user to organize data items in many-to-one families
-latitude   y        decimal          |
-longitude  y        decimal          |
-datasource n        any alphanumeric | Stores description of marker
-startDate  y         [valid date](https://msdn.microsoft.com/library/ff743760(v=vs.94).aspx) | First date at which item is visible
 
 
 ### Layers
