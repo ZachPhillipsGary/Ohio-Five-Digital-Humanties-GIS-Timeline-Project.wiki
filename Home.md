@@ -12,6 +12,7 @@ You can create a map either by going to the app and pressing the _create_ button
 
 
 
+
 ### Markers
 Marker are used to represent single points of data on the time map. 
 #### Required Fields
