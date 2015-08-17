@@ -8,7 +8,7 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 ### Markers
 Marker are used to represent single points of data on the time map. 
-`
+
 Field | Required | Legal values      | Purpose
 type       y        marker           | Let's the program know what type of data to expect in this row
 category   n        any alphanumeric | Allows the user to organize data items in many-to-one families
@@ -17,7 +17,7 @@ longitude  y        decimal          |
 datasource n        any alphanumeric | Stores description of marker
 startDate y         [valid date](https://msdn.microsoft.com/library/ff743760(v=vs.94).aspx) | First date at which item is visible
 
-`
+
 ### Layers
 Supported Formats:
 * KML / KMLz
