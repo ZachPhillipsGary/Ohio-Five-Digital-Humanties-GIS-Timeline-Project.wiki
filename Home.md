@@ -5,7 +5,7 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 
 ## Overview
-### Creating a map. 
+### Creating a map manually. 
 You can create a map either by going to the app and pressing the _create_ button or by creating a new spreadsheet in Google Drive. Once you have created sheet, _place the following values in the columns of the first row_.
 ![fields](http://s3.postimg.org/m2nprxv6b/Screen_Shot_2015_08_17_at_2_38_35_PM.png)
 
