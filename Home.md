@@ -4,7 +4,11 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 
 
-## Features
+## Overview
+
+### Markers
+
+
 ### Layers
 Supported Formats:
 * KML / KMLz
@@ -13,4 +17,4 @@ Supported Formats:
 
 [Need to convert a Esri ArcGIS shape file into a supported format? ](http://blogs.library.duke.edu/data/2011/09/12/converting-arcgis-layers-to-google-earth/)
 
-## Required columns
+Required columns
