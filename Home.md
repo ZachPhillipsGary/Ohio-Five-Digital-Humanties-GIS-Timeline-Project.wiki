@@ -8,8 +8,16 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 ### Markers
 Marker are used to represent single points of data on the time map. 
-Field | Required | Legal values      | Purpose
-type       y        marker           | Let's the program know what type of data to expect in this row
+
+| Field        | Required           | Purpose  |
+| ------------- |:-------------:| -----:|
+| type     | y | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
+
+ | | Legal values      |       y        marker           | Let's the program know what type of data to expect in this row
 category   n        any alphanumeric | Allows the user to organize data items in many-to-one families
 latitude   y        decimal          |
 longitude  y        decimal          |
