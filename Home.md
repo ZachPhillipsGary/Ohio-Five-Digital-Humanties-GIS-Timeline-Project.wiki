@@ -14,14 +14,20 @@ A "time map" is a map synched to a timeline. A time map allows someone to load o
 ### Creating a map manually. 
 You can create a map either by going to the app and pressing the _create_ button or by creating a new spreadsheet in Google Drive. Once you have created sheet, _place the following values in the columns of the first row_.
 ![fields](http://s3.postimg.org/m2nprxv6b/Screen_Shot_2015_08_17_at_2_38_35_PM.png)
-Next, you'll need to publish the Google sheets document to the internet. This will allow others (include the App) to see your your data on the map.
+Next, you'll need to publish the Google sheets document to the internet. This will allow others (include the App) to see your your data on the map. Open the document in Google Drive and follow these steps.
+To publish a file:
+
+Open a document, spreadsheet, presentation, or drawing.
+1. Click the File menu.
+2. Select Publish to the Web.
+3. Click Publish.
 
 
 
 
 
 ### Markers
-Marker are used to represent single points of data on the time map. 
+Marker are used to represent single points of data on the time map. To add a marker to an existing map, simply click on the white bar at the top of the page and select 'add data' from the dropdown menu. A window will appear on the right hand side of 
 #### Required Fields
 
 | Field        | Legal Values           | Purpose  |
