@@ -5,9 +5,16 @@ The goal of this project is to create an embeddable and easy to use tool for stu
 
 
 ## Overview
+
+### What is a time map?
+A "time map" is a map synched to a timeline. A time map allows someone to load one or more datasets onto a map and a timeline simultaneously. By default, only items in the visible range of the timeline are displayed on the map. Here are some examples:
+
+
+ 
 ### Creating a map manually. 
 You can create a map either by going to the app and pressing the _create_ button or by creating a new spreadsheet in Google Drive. Once you have created sheet, _place the following values in the columns of the first row_.
 ![fields](http://s3.postimg.org/m2nprxv6b/Screen_Shot_2015_08_17_at_2_38_35_PM.png)
+Next, you'll need to publish the Google sheets document to the internet. This will allow others (include the App) to see your your data on the map.
 
 
 
